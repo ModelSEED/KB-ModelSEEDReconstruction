@@ -16,6 +16,7 @@ from modelseedpy.core.msgenomeclassifier import MSGenomeClassifier
 from modelseedpy.core.mstemplate import MSTemplateBuilder
 from modelseedpy.core.msgenome import normalize_role
 from kbbasemodules.basemodelingmodule import BaseModelingModule
+from ModelSEEDReconstruction.model_fields import set_reconstruction_fields
 <<<<<<< HEAD
 =======
 # from mscommunity import MSCommunity
@@ -160,6 +161,7 @@ class ModelSEEDRecon(BaseModelingModule):
             base_model = FBAModel({'id':gid+params["suffix"], 'name':genome.scientific_name})
             builder = MSBuilder(genome, self.gs_template)
             mdl = builder.build(base_model, '0', False, False)            
+            set_reconstruction_fields(mdl, gid+params["suffix"])
             mdl.genome = genome
             mdl.template = self.gs_template
             mdl.core_template_ref = str(self.core_template.info)
