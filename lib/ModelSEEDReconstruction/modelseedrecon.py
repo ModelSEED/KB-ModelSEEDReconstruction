@@ -17,10 +17,7 @@ from modelseedpy.core.mstemplate import MSTemplateBuilder
 from modelseedpy.core.msgenome import normalize_role
 from kbbasemodules.basemodelingmodule import BaseModelingModule
 from ModelSEEDReconstruction.model_fields import set_reconstruction_fields
-<<<<<<< HEAD
-=======
 # from mscommunity import MSCommunity
->>>>>>> 68eeb49 (update)
 
 logger = logging.getLogger(__name__)
 
